@@ -1,0 +1,7 @@
+# Hyper-V to Azure - Full Company Migration Playbook
+> Company-grade Hyper-V to Azure migration playbook by Boryslav Deputat.
+
+- GitHub: https://github.com/boryslavdeputat/hyperv-to-azure-migration-playbook
+- Author: Boryslav Deputat · info@boryslavdeputat.com · https://boryslavdeputat.com/
+- Profile llms: https://boryslavdeputat.github.io/boryslavdeputat/llms.txt · Site llms: https://boryslavdeputat.com/llms.txt
+- Includes: RACI, Azure contacts, AD/DC, tunnels, agents, sysadmin/devops/network runbooks, cost model, scripts
