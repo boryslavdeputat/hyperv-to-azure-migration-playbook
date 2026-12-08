@@ -13,6 +13,10 @@
 This repository is a **complete program kit** to move **on-premises Hyper-V infrastructure to Azure** - not a marketing one-pager. It includes role-based runbooks, Active Directory / Domain Controller strategy, hybrid networking, migration agents, cutover scripts, and cost planning tables.
 
 
+## 2027 update
+
+Azure Migrate's appliance makes Hyper-V the most native exit: 30 days of discovery data drives right-sizing, Hybrid Benefit is modeled per workload, and the CAF landing zone needs an AI subscription, GPU quota, and private model endpoints from Wave 0. Details: [docs/2027-update.md](docs/2027-update.md).
+
 ## What "full migration" means here
 
 | In scope | Out of scope (unless extended) |
